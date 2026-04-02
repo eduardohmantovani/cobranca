@@ -8,6 +8,7 @@ import BeneficiariosPage from "../pages/Beneficiarios/BeneficiariosPage";
 import ClientesPage from "../pages/Clientes/ClientesPage";
 import ContratosPage from "../pages/Contratos/ContratosPage";
 import ContratoDetalhe from "../pages/Contratos/ContratoDetalhe";
+import ParcelasPage from "../pages/Parcelas/ParcelasPage";
 
 
 
@@ -37,6 +38,7 @@ export default function AppRoutes() {
           <Route path="/ClientesPage" element={<ClientesPage />} />
           <Route path="/ContratosPage" element={<ContratosPage />} />
           <Route path="/contratos/:id" element={<ContratoDetalhe />} />
+          <Route path="ParcelasPage" element={<ParcelasPage />} />
           {/* <Route path="/tenants" element={<Tenants />} />
         <Route path="/users" element={<Users />} /> */}
 

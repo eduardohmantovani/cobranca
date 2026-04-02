@@ -29,6 +29,12 @@ export const menuItem: MenuItem[] = [
     icon: () => <DescriptionOutlinedIcon />,
     accessibleFor: [1, 2],
   },
+    {
+    name: "Cobrança",
+    route: "/ParcelasPage",
+    icon: () => <DescriptionOutlinedIcon />,
+    accessibleFor: [1, 2],
+  },
   {
     name: "Cadastros",
     icon: () => <FolderSharedOutlinedIcon />,
